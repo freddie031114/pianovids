@@ -1,0 +1,26 @@
+{
+  "title": "Aura (funny brainrot)",
+  "voice": {"seed": 1},
+  "lines": [
+    {"t": "In this town, everybody has an aura number over their head.", "gap": 0.14, "captions": ["in this", "town", "everybody", "has", "an aura", "number", "over", "their", "head"]},
+    {"t": "Except me.", "gap": 0.14, "captions": ["except", "me"]},
+    {"t": "Mine says six{6} seven.{7}", "gap": 0.75, "captions": ["mine", "says", "6", "7"]},
+    {"chant": true},
+    {"t": "So I locked in.", "gap": 0.2, "captions": ["so i", "locked", "in"]},
+    {"t": "Day one. I held the door for a grandma.", "gap": 0.1, "captions": ["day one", "i held", "the door", "for a", "grandma"]},
+    {"t": "Plus five hundred.", "gap": 0.28, "captions": ["plus", "five", "hundred"]},
+    {"t": "Day two. I waved at someone who was waving behind me.", "gap": 0.2, "captions": ["day two", "i waved", "at someone", "who was", "waving", "behind", "me"]},
+    {"t": "Minus ten thousand.", "gap": 0.35, "captions": ["minus", "ten", "thousand"]},
+    {"t": "Day three. The waiter said enjoy your food. I said, you too.", "gap": 0.35, "captions": ["day three", "the waiter", "said", "enjoy", "your", "food", "i said", "you too"]},
+    {"t": "Minus a million.", "gap": 0.45, "captions": ["minus", "a million"]},
+    {"t": "Now the whole town thinks I'm an NPC.{NPC}", "gap": 0.22, "captions": ["now the", "whole", "town", "thinks", "i'm an", "NPC"]},
+    {"t": "So I did the one thing nobody here can do.", "gap": 0.2, "captions": ["so i", "did the", "one", "thing", "nobody", "here", "can", "do"]},
+    {"t": "I put my phone down.", "gap": 0.35, "captions": ["i put", "my phone", "down"]},
+    {"t": "For four whole seconds.", "gap": 1.1, "captions": ["for four", "whole", "seconds"]},
+    {"t": "The sky cracked open.", "gap": 0.5, "captions": ["the sky", "cracked", "open"]},
+    {"t": "Infinite aura.", "gap": 0.55, "captions": ["infinite", "aura"]},
+    {"t": "Now I'm the mayor.", "gap": 0.35, "captions": ["now", "i'm the", "mayor"]},
+    {"chant": true},
+    {"t": "Drop your aura in the comments. Be honest.", "gap": 0.1, "captions": ["drop", "your", "aura", "in the", "comments", "be honest"]}
+  ]
+}

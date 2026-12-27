@@ -1,0 +1,17 @@
+{
+  "name": "in-this-town-reels",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@expo-google-fonts/nunito": "0.2.3",
+    "@react-three/fiber": "8.18.0",
+    "@remotion/cli": "4.0.551",
+    "@remotion/three": "4.0.551",
+    "@types/three": "0.170.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.551",
+    "three": "0.170.0",
+    "typescript": "5.9.3"
+  }
+}

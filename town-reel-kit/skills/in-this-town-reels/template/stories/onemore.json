@@ -1,0 +1,25 @@
+{
+  "title": "One More (sad)",
+  "voice": {"seed": 1},
+  "lines": [
+    {"t": "In this town, every kid gets picked up at six.", "gap": 0.3, "captions": ["in this", "town", "every", "kid", "gets", "picked", "up at", "six"]},
+    {"t": "Except me.", "gap": 0.28, "captions": ["except", "me"]},
+    {"chant": true},
+    {"t": "One more. That's what my dad said, every time I missed.", "gap": 0.3, "captions": ["one", "more", "that's", "what", "my", "dad", "said", "every", "time", "i missed"]},
+    {"t": "He was a firefighter.", "gap": 0.32, "captions": ["he was", "a firefighter"]},
+    {"t": "The last night, I missed nine shots in a row.", "gap": 0.22, "captions": ["the last", "night", "i", "missed", "nine", "shots", "in a", "row"]},
+    {"t": "Then his radio went off.", "gap": 0.35, "captions": ["then", "his", "radio", "went", "off"]},
+    {"t": "He said, hold that thought, champ.", "gap": 0.5, "tempo": 0.95, "captions": ["he said", "hold", "that", "thought", "champ"]},
+    {"t": "So I'm still holding it.", "gap": 0.4, "tempo": 0.95, "captions": ["so", "i'm still", "holding", "it"]},
+    {"t": "Three years now.", "gap": 0.45, "tempo": 0.92, "captions": ["three", "years", "now"]},
+    {"t": "Every night at six, a red truck drives past.", "gap": 0.35, "captions": ["every", "night", "at six", "a red", "truck", "drives", "past"]},
+    {"t": "Tonight, I finally made the shot.", "gap": 0.55, "captions": ["tonight", "i", "finally", "made", "the shot"]},
+    {"t": "And the truck stopped.", "gap": 0.6, "tempo": 0.95, "captions": ["and the", "truck", "stopped"]},
+    {"t": "His whole crew climbed out.", "gap": 0.35, "captions": ["his whole", "crew", "climbed", "out"]},
+    {"t": "They'd been watching, every single night.", "gap": 0.45, "captions": ["they'd", "been", "watching", "every", "single", "night"]},
+    {"t": "The captain knelt down and said,", "gap": 0.35, "tempo": 0.96, "captions": ["the captain", "knelt", "down", "and said"]},
+    {"t": "One more?", "gap": 0.6, "tempo": 0.85, "captions": ["one", "more?"]},
+    {"t": "And somebody finally picked me up.", "gap": 0.7, "tempo": 0.93, "captions": ["and somebody", "finally", "picked", "me", "up"]},
+    {"t": "Call someone you miss.", "gap": 0.2, "tempo": 0.93, "captions": ["call", "someone", "you", "miss"]}
+  ]
+}

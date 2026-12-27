@@ -1,0 +1,21 @@
+{
+  "title": "Stay Up (mystery)",
+  "voice": {"seed": 1},
+  "lines": [
+    {"t": "In this town, everybody is asleep by nine.", "gap": 0.35, "captions": ["in this", "town", "everybody", "is asleep", "by", "nine"]},
+    {"t": "Except me.", "gap": 0.28, "captions": ["except", "me"]},
+    {"chant": true},
+    {"t": "At nine oh one, the streetlights turn blue.", "gap": 0.35, "captions": ["at nine", "oh one", "the streetlights", "turn", "blue"]},
+    {"t": "At nine oh two, the moon opens its eye.", "gap": 0.9, "captions": ["at nine", "oh", "two", "the moon", "opens", "its eye"]},
+    {"t": "It checks every window.", "gap": 0.35, "captions": ["it checks", "every", "window"]},
+    {"t": "If your light is on, it takes it.", "gap": 0.6, "captions": ["if your", "light", "is on", "it takes", "it"]},
+    {"t": "Last night, it found mine.", "gap": 0.6, "tempo": 0.98, "captions": ["last", "night", "it found", "mine"]},
+    {"t": "So I did the one thing nobody ever tried.", "gap": 0.4, "captions": ["so i", "did the", "one", "thing", "nobody", "ever", "tried"]},
+    {"t": "I waved.", "gap": 0.9, "tempo": 0.92, "captions": ["i waved"]},
+    {"t": "And the moon waved back.", "gap": 0.8, "tempo": 0.95, "captions": ["and the", "moon", "waved", "back"]},
+    {"t": "It was never stealing the lights.", "gap": 0.35, "captions": ["it was", "never", "stealing", "the lights"]},
+    {"t": "It was looking for someone to stay up with.", "gap": 0.6, "tempo": 0.95, "captions": ["it was", "looking", "for someone", "to stay", "up", "with"]},
+    {"t": "So now, every night, I do.", "gap": 0.7, "tempo": 0.95, "captions": ["so", "now", "every", "night", "i do"]},
+    {"t": "Is your light still on?", "gap": 0.2, "tempo": 0.92, "captions": ["is your", "light", "still", "on?"]}
+  ]
+}
